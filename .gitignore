@@ -42,3 +42,16 @@ yarn-error.*
 
 pages/features.js
 components/
+
+# Local configuration and generated files
+Thumbs.db
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local.env
+*.pfx
+npm-debug.log*
+coverage/
+.next/
